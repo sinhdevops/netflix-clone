@@ -54,7 +54,7 @@ const MoviePage = () => {
               <span>{movie.runtime} min</span>
             </div>
             <div className='flex flex-wrap gap-2 mb-4'>
-              {movie.genres.map((genre) => (
+              {movie.genres.map((genre: any) => (
                 <span
                   key={genre.name}
                   className='bg-gray-800 px-3 py-1 rounded-full text-sm'
@@ -121,7 +121,9 @@ const MoviePage = () => {
                 <span className='ml-2'>
                   {movie.productionCompanies &&
                   movie.productionCompanies.length > 0
-                    ? movie.productionCompanies.map((c) => c.name).join(', ')
+                    ? movie.productionCompanies
+                        .map((c: any) => c.name)
+                        .join(', ')
                     : 'N/A'}
                 </span>
               </li>
@@ -131,7 +133,9 @@ const MoviePage = () => {
                 <span className='ml-2'>
                   {movie.productionCountries &&
                   movie.productionCountries.length > 0
-                    ? movie.productionCountries.map((c) => c.name).join(', ')
+                    ? movie.productionCountries
+                        .map((c: any) => c.name)
+                        .join(', ')
                     : 'N/A'}
                 </span>
               </li>
@@ -142,7 +146,9 @@ const MoviePage = () => {
                 </span>
                 <span className='ml-2'>
                   {movie.spokenLanguages && movie.spokenLanguages.length > 0
-                    ? movie.spokenLanguages.map((l) => l.englishName).join(', ')
+                    ? movie.spokenLanguages
+                        .map((l: any) => l.englishName)
+                        .join(', ')
                     : 'N/A'}
                 </span>
               </li>

@@ -1,0 +1,1 @@
+{"version":3,"file":"react-query.config.js","sourceRoot":"","sources":["react-query.config.ts"],"names":[],"mappings":"AAAA,uDAAuD;AAEvD,OAAO,EAIL,WAAW,EACZ,MAAM,uBAAuB,CAAC;AAG/B,MAAM,WAAW,GAAmB;IAClC,OAAO,EAAE;QACP,gBAAgB,EAAE,IAAI;QACtB,oBAAoB,EAAE,KAAK;QAC3B,KAAK,EAAE,KAAK;KACb;CACF,CAAC;AAgCF,MAAM,CAAC,MAAM,WAAW,GAAG,IAAI,WAAW,CAAC,EAAE,cAAc,EAAE,WAAW,EAAE,CAAC,CAAC"}
